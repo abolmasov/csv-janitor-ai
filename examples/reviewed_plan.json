@@ -1,0 +1,176 @@
+{
+  "operations": [
+    {
+      "op": "drop_empty_rows",
+      "column": "",
+      "argument": "",
+      "mapping": [],
+      "reason": "blank line in export"
+    },
+    {
+      "op": "rename_column",
+      "column": " Customer Name ",
+      "argument": "customer_name",
+      "mapping": [],
+      "reason": "snake_case"
+    },
+    {
+      "op": "rename_column",
+      "column": "E-mail",
+      "argument": "email",
+      "mapping": [],
+      "reason": "snake_case"
+    },
+    {
+      "op": "rename_column",
+      "column": "Signup Date",
+      "argument": "signup_date",
+      "mapping": [],
+      "reason": "snake_case"
+    },
+    {
+      "op": "rename_column",
+      "column": "Country",
+      "argument": "country",
+      "mapping": [],
+      "reason": "snake_case"
+    },
+    {
+      "op": "rename_column",
+      "column": "Plan",
+      "argument": "plan",
+      "mapping": [],
+      "reason": "snake_case"
+    },
+    {
+      "op": "rename_column",
+      "column": "MRR",
+      "argument": "mrr_usd",
+      "mapping": [],
+      "reason": "snake_case; values are USD"
+    },
+    {
+      "op": "rename_column",
+      "column": "Active?",
+      "argument": "is_active",
+      "mapping": [],
+      "reason": "snake_case boolean"
+    },
+    {
+      "op": "strip_whitespace",
+      "column": "customer_name",
+      "argument": "",
+      "mapping": [],
+      "reason": "padded names"
+    },
+    {
+      "op": "strip_whitespace",
+      "column": "mrr_usd",
+      "argument": "",
+      "mapping": [],
+      "reason": "padded numbers"
+    },
+    {
+      "op": "normalize_case",
+      "column": "email",
+      "argument": "lower",
+      "mapping": [],
+      "reason": "emails are case-insensitive"
+    },
+    {
+      "op": "standardize_missing",
+      "column": "signup_date",
+      "argument": "",
+      "mapping": [],
+      "reason": "'null' placeholder"
+    },
+    {
+      "op": "standardize_missing",
+      "column": "mrr_usd",
+      "argument": "",
+      "mapping": [],
+      "reason": "'N/A' and '-' placeholders"
+    },
+    {
+      "op": "standardize_missing",
+      "column": "is_active",
+      "argument": "",
+      "mapping": [],
+      "reason": "blank value"
+    },
+    {
+      "op": "parse_date",
+      "column": "signup_date",
+      "argument": "dayfirst",
+      "mapping": [],
+      "reason": "'14/01/2026' only parses day-first"
+    },
+    {
+      "op": "map_values",
+      "column": "country",
+      "argument": "",
+      "mapping": [
+        {
+          "source": "UK",
+          "target": "United Kingdom"
+        },
+        {
+          "source": "U.K.",
+          "target": "United Kingdom"
+        },
+        {
+          "source": "uk",
+          "target": "United Kingdom"
+        },
+        {
+          "source": "USA",
+          "target": "United States"
+        },
+        {
+          "source": "U.S.",
+          "target": "United States"
+        },
+        {
+          "source": "US",
+          "target": "United States"
+        },
+        {
+          "source": "usa",
+          "target": "United States"
+        }
+      ],
+      "reason": "same countries, different spellings"
+    },
+    {
+      "op": "normalize_case",
+      "column": "plan",
+      "argument": "lower",
+      "mapping": [],
+      "reason": "plan tiers are an enum"
+    },
+    {
+      "op": "to_number",
+      "column": "mrr_usd",
+      "argument": "",
+      "mapping": [],
+      "reason": "currency strings"
+    },
+    {
+      "op": "to_boolean",
+      "column": "is_active",
+      "argument": "",
+      "mapping": [],
+      "reason": "yes/no/Y/N/true/false"
+    },
+    {
+      "op": "drop_duplicates",
+      "column": "",
+      "argument": "",
+      "mapping": [],
+      "reason": "exact duplicate row for Katherine Johnson"
+    }
+  ],
+  "notes": [
+    "Radia Perlman: '(19.00)' MRR becomes -19.0; confirm whether this is a refund or a data error."
+  ]
+}

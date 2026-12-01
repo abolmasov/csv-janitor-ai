@@ -1,0 +1,11 @@
+customer_name,email,signup_date,country,plan,mrr_usd,is_active
+Ada Lovelace,ada@example.com,2026-01-14,United Kingdom,pro,1200.0,True
+Grace Hopper,grace@example.com,2026-01-14,United Kingdom,pro,99.0,True
+Alan Turing,alan@example.com,2026-01-20,United Kingdom,pro,99.0,True
+Katherine Johnson,katherine@example.com,2026-02-03,United States,basic,,False
+Edsger Dijkstra,edsger@example.com,2026-02-05,Netherlands,basic,19.0,False
+Barbara Liskov,barbara@example.com,2026-02-11,United States,enterprise,4500.0,True
+Donald Knuth,don@example.com,2026-02-11,United States,enterprise,4500.0,False
+Margaret Hamilton,margaret@example.com,,United States,pro,1200.0,True
+Tim Berners-Lee,tim@example.com,2026-03-01,United Kingdom,pro,,
+Radia Perlman,radia@example.com,2026-01-03,United States,basic,-19.0,False

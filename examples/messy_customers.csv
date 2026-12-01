@@ -1,0 +1,13 @@
+ Customer Name ,E-mail,Signup Date,Country,Plan,MRR,Active?
+ Ada Lovelace,ada@example.com,2026-01-14,UK,pro,"$1,200.00",yes
+Grace Hopper ,GRACE@EXAMPLE.COM,14/01/2026,United Kingdom,Pro,$99,Y
+Alan Turing,alan@example.com,"Jan 20, 2026",U.K.,PRO,99.00,TRUE
+Katherine Johnson,katherine@example.com,2026/02/03,USA,basic,N/A,no
+Katherine Johnson,katherine@example.com,2026/02/03,USA,basic,N/A,no
+Edsger Dijkstra,edsger@example.com,05/02/2026,Netherlands,Basic,19,N
+,,,,,,
+Barbara Liskov,barbara@example.com,2026-02-11,United States,enterprise,"4,500",yes
+Donald Knuth,don@example.com,11 Feb 2026,U.S.,Enterprise,4500 USD,false
+Margaret Hamilton,margaret@example.com,null,US,pro, 1200 ,Yes
+Tim Berners-Lee,tim@example.com,2026-03-01,uk,pro,-,
+Radia Perlman,radia@example.com,03/01/2026,usa,basic,(19.00),no
